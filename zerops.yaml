@@ -1,0 +1,3 @@
+services:
+  - hostname: ubuntu
+    type: ubuntu@22.04
